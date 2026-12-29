@@ -15,7 +15,7 @@ const CONFIG = {
     cherry: "https://udify.app/chat/cW6t8CRvsZGLX413",
     corn: ""
   }
-};
+
 
 
 /* =========================================================
@@ -600,7 +600,7 @@ function startGallery() {
 
   galleryTimer = setInterval(() => {
     updateGallery(currentImageIndex + 1);
-  }, 3500);
+  }, 2200);
 }
 
 function initGallery() {
