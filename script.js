@@ -11,8 +11,8 @@ const CONFIG = {
   // 如果项目有可公开访问的链接，在对应位置填写。
   // 暂时没有公开链接时留空，页面会自动隐藏该链接按钮。
   links: {
-    shuyi: "",
-    cherry: "",
+    shuyi: "https://liurui412.github.io/shuyi-download/",
+    cherry: "https://udify.app/chat/cW6t8CRvsZGLX413",
     corn: ""
   }
 };
