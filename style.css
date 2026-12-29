@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap');
 
 :root {
@@ -7,7 +8,7 @@
   --line: #dce0d7;
   --green: #496b4e;
   --green-soft: #e8ede3;
-  --deep-green: #608468;
+  --deep-green: #2e4a34;
   --white: #fffefa;
   --shadow: 0 24px 80px rgba(20, 32, 24, .22);
   --sans: 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
@@ -874,7 +875,8 @@ a:focus-visible {
 
 .gallery-control {
   position: absolute;
-  top: 48%;
+  top: 50%;
+  transform: translateY(-50%);
   width: 40px;
   height: 40px;
   border: 0;
@@ -991,7 +993,7 @@ a:focus-visible {
   transition: .22s;
 }
 
-.shturl.cc/ {
+.toast.show {
   opacity: 1;
   transform: translate(-50%, 0);
 }
